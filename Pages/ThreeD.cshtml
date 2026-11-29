@@ -1,0 +1,8 @@
+@page
+@model GalleryPageModel
+@{
+    Model.Configure("3d");
+    ViewData["Title"] = Model.GalleryTitle;
+}
+
+<partial name="_Gallery" model="Model" />

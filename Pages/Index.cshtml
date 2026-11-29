@@ -1,0 +1,95 @@
+@page
+@model IndexModel
+@{
+    ViewData["Title"] = "MGGUY's Portfolio";
+}
+
+<nav class="fixed top-0 left-0 w-full h-[72px] bg-[#F9F8F3] text-[#36302B] z-50 shadow-sm flex items-center transition-all duration-300">
+    <div class="w-full max-w-7xl mx-auto px-6 flex justify-between items-center relative">
+        <a href="#" class="text-xl md:text-2xl font-black uppercase tracking-tighter">MGGUY</a>
+        <div class="hidden md:flex gap-8 text-xs md:text-sm font-bold uppercase tracking-widest">
+            <a href="#about" class="hover:text-gray-500 transition-colors">About</a>
+            <a href="#apps" class="hover:text-gray-500 transition-colors">Apps</a>
+            <a href="#content" class="hover:text-gray-500 transition-colors">Content</a>
+            <a href="#socials" class="hover:text-gray-500 transition-colors">Socials</a>
+        </div>
+        <button id="mobile-menu-btn" type="button" class="md:hidden p-2 text-[#36302B] focus:outline-none" aria-label="Open menu" aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" /></svg>
+        </button>
+        <div id="mobile-menu" class="hidden absolute top-[72px] left-0 w-full bg-[#F9F8F3] border-t border-gray-200 shadow-xl flex-col items-center py-6 gap-6 text-sm font-bold uppercase tracking-widest md:hidden">
+            <a href="#about" class="mobile-link hover:text-gray-500 transition-colors">About</a>
+            <a href="#apps" class="mobile-link hover:text-gray-500 transition-colors">Apps</a>
+            <a href="#content" class="mobile-link hover:text-gray-500 transition-colors">Content</a>
+            <a href="#socials" class="mobile-link hover:text-gray-500 transition-colors">Socials</a>
+        </div>
+    </div>
+</nav>
+
+<div id="home-view" class="flex flex-col w-full">
+    <header class="relative w-full h-[40vh] md:h-[50vh] bg-black overflow-hidden flex items-end pb-8 pl-6 md:pb-12 md:pl-16">
+        <img src="/Assets/Arts/Rendered/Untitled177.jpg" alt="MGGUY portfolio banner" class="absolute inset-0 w-full h-full object-cover pointer-events-none object-top">
+        <div class="absolute inset-0 bg-black/50 pointer-events-none"></div>
+        <div class="relative z-10 text-white drop-shadow-2xl">
+            <p class="text-sm md:text-xl font-bold tracking-widest uppercase mb-1 reveal-element X header-reveal" style="transition-delay: 0ms;">MGGUY's</p>
+            <h1 class="text-hero font-black uppercase tracking-tighter leading-none mb-1 reveal-element X header-reveal" style="transition-delay: 150ms;">Portfolio</h1>
+            <p class="text-lg md:text-2xl font-semibold italic opacity-90 reveal-element X header-reveal" style="transition-delay: 300ms;">Artist . 3D Animator . 3D modeler</p>
+        </div>
+    </header>
+
+    <main class="flex-grow">
+        <section id="about" class="max-w-6xl mx-auto px-6 py-12 md:py-20">
+            <h2 class="text-section font-black mb-8 leading-none reveal-element Y">About Me</h2>
+            <div class="flex flex-col md:flex-row gap-8 items-start">
+                <div class="flex-shrink-0 mx-auto md:mx-0 reveal-element Y" style="transition-delay: 100ms;">
+                    <img src="/Assets/Icons/Avatar.jpg" alt="MGGUY avatar" class="w-48 h-48 md:w-56 md:h-56 rounded-full border-[6px] border-[#36302B] object-cover object-top shadow-xl bg-white">
+                </div>
+                <div class="text-base md:text-lg leading-relaxed font-semibold max-w-3xl space-y-6 reveal-element Y" style="transition-delay: 200ms;">
+                    <p>I'm an artist from Indonesia that is specialized in drawing something more cartoonish or stylized, my art-style itself is inspired by both American and Japanese art-style. I am doing this as a hobby and a side job while also currently making my own web comic series called "ARMED and HIRED". I also do programming too like making games usually.</p>
+                    <p>I can make comics, I can draw concept arts, I also know the basics of 2d animation and had a bunch of experience with 3d animation.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="apps" class="max-w-6xl mx-auto px-6 pb-12 md:pb-20">
+            <h2 class="text-section font-black mb-8 leading-none reveal-element Y">Apps</h2>
+            <div class="flex gap-4 md:gap-6 flex-wrap">
+                <div class="app-icon reveal-element Y flex items-center justify-center" title="Ibis Paint" style="transition-delay: 100ms;"><img src="/Assets/icons/IbisPaint.svg" alt="Ibis Paint" class="w-20 h-20 md:w-28 md:h-28 object-contain"></div>
+                <div class="app-icon reveal-element Y flex items-center justify-center" title="SFM" style="transition-delay: 200ms;"><img src="/Assets/icons/Source_filmmaker.svg" alt="SFM" class="w-20 h-20 md:w-28 md:h-28 object-contain"></div>
+                <div class="app-icon reveal-element Y flex items-center justify-center" title="Blockbench" style="transition-delay: 300ms;"><img src="/Assets/icons/BlockBench.svg" alt="Blockbench" class="w-20 h-20 md:w-28 md:h-28 object-contain"></div>
+                <div class="app-icon reveal-element Y flex items-center justify-center" title="Blender" style="transition-delay: 400ms;"><img src="/Assets/icons/Blender.svg" alt="Blender" class="w-20 h-20 md:w-28 md:h-28 object-contain"></div>
+                <div class="app-icon reveal-element Y flex items-center justify-center" title="Arma 3" style="transition-delay: 500ms;"><img src="/Assets/icons/Arma3.svg" alt="Arma 3" class="w-20 h-20 md:w-28 md:h-28 object-contain"></div>
+            </div>
+        </section>
+
+        <section id="content" class="relative bg-[#36302B] text-[#F9F8F3] w-full pt-16 pb-24 overflow-hidden">
+            <img src="/Assets/Arts/Rendered/Untitled193.jpg" alt="" aria-hidden="true" class="absolute inset-0 z-0 w-full h-full object-cover grayscale opacity-15 pointer-events-none">
+            <div class="relative z-10 max-w-6xl mx-auto px-6">
+                <h2 class="text-section font-black mb-12 leading-none reveal-element Y">Content</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12">
+                    <a asp-page="/Rendered" class="content-card reveal-element Y flex flex-col items-center cursor-pointer group block" style="transition-delay: 100ms;"><div class="w-full aspect-[2/3] md:aspect-[3/4] lg:aspect-[2/3] overflow-hidden rounded-md shadow-2xl mb-4 bg-black relative"><img src="/Assets/Arts/Rendered/Untitled13%20(1).jpg" alt="Rendered arts" class="w-full h-full object-cover object-center"><div class="absolute inset-0 bg-black/20 group-hover:bg-transparent transition-colors duration-300"></div></div><h3 class="text-2xl md:text-3xl font-bold group-hover:text-gray-300 transition-colors">Rendered</h3></a>
+                    <a asp-page="/Concept" class="content-card reveal-element Y flex flex-col items-center cursor-pointer group block" style="transition-delay: 200ms;"><div class="w-full aspect-[2/3] md:aspect-[3/4] lg:aspect-[2/3] overflow-hidden rounded-md shadow-2xl mb-4 bg-white relative"><img src="/Assets/Arts/Concept/Untitled191%20(1).jpg" alt="Concept arts" class="w-full h-full object-cover object-center"><div class="absolute inset-0 bg-black/5 group-hover:bg-transparent transition-colors duration-300"></div></div><h3 class="text-2xl md:text-3xl font-bold group-hover:text-gray-300 transition-colors">Concept</h3></a>
+                    <a asp-page="/ThreeD" class="content-card reveal-element Y flex flex-col items-center cursor-pointer group block" style="transition-delay: 300ms;"><div class="w-full aspect-[2/3] md:aspect-[3/4] lg:aspect-[2/3] overflow-hidden rounded-md shadow-2xl mb-4 bg-[#A3C2F1] relative"><img src="/Assets/Arts/3d/Rook%20(1).gif" alt="3D arts" class="w-full h-full object-cover object-center"><div class="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors duration-300"></div></div><h3 class="text-2xl md:text-3xl font-bold group-hover:text-gray-300 transition-colors">3D</h3></a>
+                </div>
+            </div>
+        </section>
+
+        <section id="socials" class="max-w-6xl mx-auto px-6 py-12 md:py-20">
+            <h2 class="text-section font-black mb-8 leading-none text-[#36302B] reveal-element Y">Socials</h2>
+            <div class="flex gap-4 md:gap-6 flex-wrap">
+                <a href="https://www.instagram.com/mgguy/" target="_blank" rel="noopener noreferrer" class="app-icon reveal-element Y bg-gradient-to-tr from-[#f09433] via-[#e6683c] to-[#bc1888] px-6 py-4 rounded-3xl shadow-md flex items-center gap-3 text-white font-black text-xl md:text-2xl" style="transition-delay: 100ms;"><img src="/Assets/icons/Instagram.svg" alt="" aria-hidden="true" class="w-7 h-7 object-contain brightness-0 invert"> Instagram</a>
+                <a href="https://x.com/Mrmgguy" target="_blank" rel="noopener noreferrer" class="app-icon reveal-element Y bg-black px-6 py-4 rounded-3xl shadow-md flex items-center gap-3 text-white font-black text-xl md:text-2xl" style="transition-delay: 200ms;"><img src="/Assets/icons/Twitter%28X%29.svg" alt="" aria-hidden="true" class="w-7 h-7 object-contain brightness-0 invert"> Twitter</a>
+                <a href="https://www.reddit.com/user/Broad-Technician1552/" target="_blank" rel="noopener noreferrer" class="app-icon reveal-element Y bg-[#FF4500] px-6 py-4 rounded-3xl shadow-md flex items-center gap-3 text-white font-black text-xl md:text-2xl" style="transition-delay: 300ms;"><img src="/Assets/icons/Reddit.svg" alt="" aria-hidden="true" class="w-7 h-7 object-contain brightness-0 invert"> Reddit</a>
+            </div>
+        </section>
+    </main>
+</div>
+
+<footer class="py-24 text-center relative w-full flex flex-col items-center justify-center bg-[#F9F8F3] text-[#36302B] z-10 mt-auto shadow-[0_-10px_30px_rgba(0,0,0,0.05)]">
+    <h2 class="text-footer font-black uppercase tracking-tight mb-2 leading-none reveal-element Y">THANK YOU</h2>
+    <p class="text-xl md:text-3xl italic font-bold text-gray-700 reveal-element Y" style="transition-delay: 100ms;">For your visit</p>
+    <div class="absolute bottom-6 left-6 text-sm md:text-base font-bold flex flex-col gap-3">
+        <a href="https://www.instagram.com/mgguy/" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 hover:opacity-70 transition-opacity"><img src="/Assets/icons/Instagram.svg" alt="Instagram" class="w-5 h-5 object-contain">&#64;mgguy</a>
+        <a href="https://x.com/Mrmgguy" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 hover:opacity-70 transition-opacity"><img src="/Assets/icons/Twitter%28X%29.svg" alt="X" class="w-5 h-5 object-contain">&#64;mrmgguy</a>
+    </div>
+</footer>
+
